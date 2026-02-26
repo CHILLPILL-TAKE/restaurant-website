@@ -1,27 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
 <meta charset="UTF-8">
 <title>Breakfast Menu</title>
-<style>
-body {font-family: Arial; margin:0; padding:0; background:#fff8f0;}
-.container {display:flex;}
-.menu {width:30%; background:#ffe4e1; padding:20px;}
-.menu ul {list-style:none; padding:0;}
-.menu li {margin:10px 0;}
-.menu a {text-decoration:none; color:#800000; font-weight:bold;}
-.menu a:hover {background:#fff; padding:5px;}
-.content {width:70%; padding:20px;}
-.food {margin-bottom:20px;}
-.food img {width:150px; height:100px; border-radius:10px;}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<div class="container">
+<div style="display:flex;">
 <div class="menu">
 <h2>Menu</h2>
 <ul>
+<li><a href="index.html">Home</a></li>
 <li><a href="breakfast.html">Breakfast</a></li>
 <li><a href="lunch.html">Lunch</a></li>
 <li><a href="dinner.html">Dinner</a></li>
@@ -31,17 +22,48 @@ body {font-family: Arial; margin:0; padding:0; background:#fff8f0;}
 <div class="content">
 <h2>Breakfast Menu</h2>
 
-<div class="food"><h4>Pancakes 50rs</h4><img src="https://cdn.loveandlemons.com/wp-content/uploads/2025/01/pancakes.jpg"></div>
-<div class="food"><h4>Omelette 100 rs</h4><img src="https://i.guim.co.uk/img/media/352fcb591bc9fd92f97f51913724b0530bebe3e5/0_2429_3567_2139/master/3567.jpg?width=1200&height=900&quality=85&auto=format&fit=crop&s=f5872b12dae2f74cdc36b74bcbb16db0"></div>
-<div class="food"><h4>French Toast 60rs</h4><img src="https://cdn.loveandlemons.com/wp-content/uploads/2024/08/french-toast-recipe-500x500.jpg"></div>
-<div class="food"><h4>Idli 120rs</h4><img src="https://maayeka.com/wp-content/uploads/2013/10/soft-idli-recipe.jpg"></div>
-<div class="food"><h4>Dosa 95rs</h4><img src="https://www.awesomecuisine.com/wp-content/uploads/2009/06/Plain-Dosa.jpg"></div>
-<div class="food"><h4>Poha 40rs</h4><img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2020/01/poha.jpg"></div>
-<div class="food"><h4>Sandwich 60rs</h4><img src="https://californiaavocado.com/wp-content/uploads/2023/04/AvoBaconGrilledCheese_0011-scaled-e1682914545487.jpg"></div>
-<div class="food"><h4>Upma 50rs</h4><img src="https://www.kuchpakrahahai.in/wp-content/uploads/2016/09/Vegetable-upma.jpg"></div>
-<div class="food"><h4>Croissant 105rs</h4><img src="https://bakingamoment.com/wp-content/uploads/2019/02/IMG_2757-croissant-recipe-easy.jpg"></div>
-<div class="food"><h4>Fruit Bowl 80rs</h4><img src="https://images.archanaskitchen.com/images/recipes/world-recipes/healthy-breakfast-recipes/breakfast-bowl-recipes/fresh_fruit_bowl_recipe_d16b4666b8.jpg"></div>
+<div class="food"><img src="https://cdn.loveandlemons.com/wp-content/uploads/2025/01/pancakes.jpg"><h4>Pancakes - ₹50</h4></div>
+<div class="food"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzuHyP0M6t6UCErOEWLL_msHWXIOcX0D4ZAw&s"><h4>Omelette - ₹100</h4></div>
+<div class="food">
+  <img src="https://cdn.loveandlemons.com/wp-content/uploads/2024/08/french-toast-recipe-500x500.jpg">
+  <h4>French Toast - ₹60</h4>
+</div>
 
+<div class="food">
+  <img src="https://maayeka.com/wp-content/uploads/2013/10/soft-idli-recipe.jpg">
+  <h4>Idli - ₹120</h4>
+</div>
+
+<div class="food">
+  <img src="https://www.awesomecuisine.com/wp-content/uploads/2009/06/Plain-Dosa.jpg">
+  <h4>Dosa - ₹95</h4>
+</div>
+
+<div class="food">
+  <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2020/01/poha.jpg">
+  <h4>Poha - ₹40</h4>
+</div>
+
+<div class="food">
+  <img src="https://californiaavocado.com/wp-content/uploads/2023/04/AvoBaconGrilledCheese_0011-scaled-e1682914545487.jpg">
+  <h4>Sandwich - ₹60</h4>
+</div>
+
+<div class="food">
+  <img src="https://www.kuchpakrahahai.in/wp-content/uploads/2016/09/Vegetable-upma.jpg">
+  <h4>Upma - ₹50</h4>
+</div>
+
+<div class="food">
+  <img src="https://bakingamoment.com/wp-content/uploads/2019/02/IMG_2757-croissant-recipe-easy.jpg">
+  <h4>Croissant - ₹105</h4>
+</div>
+
+<div class="food">
+  <img src="https://images.archanaskitchen.com/images/recipes/world-recipes/healthy-breakfast-recipes/breakfast-bowl-recipes/fresh_fruit_bowl_recipe_d16b4666b8.jpg">
+  <h4>Fruit Bowl - ₹80</h4>
+</div>
+<script src="script.js"></script>
 </div>
 </div>
 
